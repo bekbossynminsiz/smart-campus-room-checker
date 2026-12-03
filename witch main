@@ -1,0 +1,14 @@
+warning: in the working copy of 'src/rules.ts', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/src/rules.ts b/src/rules.ts[m
+[1mindex 9fa5724..fe812a3 100644[m
+[1m--- a/src/rules.ts[m
+[1m+++ b/src/rules.ts[m
+[36m@@ -15,7 +15,7 @@[m [mexport interface CheckInput {[m
+   roomId: unknown[m
+   start: unknown[m
+   duration: unknown[m
+[31m-}[m
+[32m+[m[32m}[m[41m [m
+ [m
+ export interface CheckResult {[m
+   status: CheckStatus[m
