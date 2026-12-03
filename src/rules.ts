@@ -15,7 +15,7 @@ export interface CheckInput {
   roomId: unknown
   start: unknown
   duration: unknown
-} 
+}
 
 export interface CheckResult {
   status: CheckStatus
