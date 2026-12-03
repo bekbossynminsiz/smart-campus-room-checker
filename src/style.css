@@ -1,0 +1,175 @@
+:root {
+  --green-500: #16803c;
+  --green-50: #e9f7ee;
+  --red-500: #b3261e;
+  --red-50: #fdecea;
+  --amber-500: #8a5a00;
+  --amber-50: #fff5e0;
+  --neutral-900: #1c2330;
+  --neutral-700: #4a5568;
+  --neutral-200: #e3e8ef;
+  --neutral-100: #f4f6fa;
+  --surface: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--neutral-900);
+  background: var(--neutral-100);
+}
+
+#app {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+h1 {
+  font-size: 1.375rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.intro {
+  margin: 0;
+  color: var(--neutral-700);
+  font-size: 0.9rem;
+}
+
+.checker {
+  background: var(--surface);
+  border: 1px solid var(--neutral-200);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.field select,
+.field input {
+  font: inherit;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--neutral-200);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--neutral-900);
+}
+
+.field select:focus-visible,
+.field input:focus-visible,
+.checker button:focus-visible {
+  outline: 2px solid var(--neutral-900);
+  outline-offset: 2px;
+}
+
+.checker button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--neutral-900);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.checker button:hover {
+  background: #334155;
+}
+
+.result {
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 0.25rem;
+  border: 1px solid transparent;
+}
+
+.result--available {
+  background: var(--green-50);
+  border-color: var(--green-500);
+  color: var(--green-500);
+}
+
+.result--unavailable {
+  background: var(--red-50);
+  border-color: var(--red-500);
+  color: var(--red-500);
+}
+
+.result--validation {
+  background: var(--amber-50);
+  border-color: var(--amber-500);
+  color: var(--amber-500);
+}
+
+.result--empty {
+  background: var(--surface);
+  border-color: var(--neutral-200);
+  color: var(--neutral-700);
+}
+
+.bookings {
+  background: var(--surface);
+  border: 1px solid var(--neutral-200);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.bookings h2 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.bookings__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.bookings__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.bookings__empty {
+  color: var(--neutral-700);
+}
+
+.bookings__badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  background: var(--neutral-100);
+  border: 1px solid var(--neutral-200);
+  color: var(--neutral-700);
+}
+
+.bookings__badge--blocked {
+  background: var(--red-50);
+  border-color: var(--red-500);
+  color: var(--red-500);
+}
